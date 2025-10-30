@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منظم الوقت - Time Organizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== Navbar ===== -->
+    <nav><nav>
+      <nav class="navbar">
+        <div class="nav-container">
+          <img src="logo.png" alt="Rahma Time Logo" class="logo">
+          <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+          <ul class="nav-links" id="navLinks">
+            <!-- 🔘 زر تفعيل الوضع الداكن -->
+<div style="position: fixed; bottom: 20px; right: 20px;">
+  <button id="darkModeToggle">🌙 وضع داكن</button>
+</div>
+
+
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#about">عن الموقع</a></li>
+            <li><a href="#features">المميزات</a></li>
+            <li><a href="#contact">تواصل</a></li>
+          </ul>
+        </div>
+      </nav>
+      
+  
+    <!-- ===== الصفحة الرئيسية ===== -->
+    <section id="home">
+      <h2>مرحبًا بك في منظم الوقت!</h2>
+      <p>ابدأ بتنظيم يومك وزيادة إنتاجيتك من خلال إدارة مهامك ومتابعة تقدمك بسهولة.</p>
+      <a href="#tasks">ابدأ الآن</a>
+    </section>
+  
+    <!-- ===== صفحة المهام ===== -->
+    <section id="tasks">
+      <h2>📝 مهامي اليومية</h2>
+      <input type="text" id="taskInput" placeholder="أدخل مهمة جديدة...">
+      <button onclick="addTask()">إضافة</button>
+      <ul id="taskList"></ul>
+    </section>
+  
+    <!-- ===== مؤقت التركيز ===== -->
+    <section id="timer">
+      <h2>⏳ مؤقت التركيز</h2>
+      
+      <input type="number" id="customTime" placeholder="مدة بالدقائق">
+<button onclick="setCustomTime()">ابدأ</button>
+      <div id="time">25:00</div>
+      <div class="buttons">
+        <button id="startButton">ابدأ</button>
+        <button id="resetButton">إعادة ضبط</button>
+      </div>
+      
+
+    </section>
+  
+    <!-- ===== صفحة التحفيز ===== -->
+    <section id="motivation">
+    <h2>💡 اقتباس اليوم</h2>
+    <div class="quote-card">
+      <div id="quote" class="show">"ابدأ الآن، فالوقت لن يكون مثاليًا أبدًا!"</div>
+    </div>
+    <button onclick="newQuote()">اقتباس جديد</button>
+  </section>
+
+  <section id="tips">
+    <h2>💡 نصائح سريعة</h2>
+    <div class="card">ابدأ يومك بتحديد 3 أولويات فقط.</div>
+    <div class="card">خذ راحة قصيرة كل فترة للتركيز.</div>
+    <div class="card">ابتعد عن الهاتف أثناء المذاكرة.</div>
+  </section>
+  
+  
+    <footer>
+      © 2025 Rahma Mostafa – جميع الحقوق محفوظة
+    </footer>  
+  <script src="script.js"></script>
+
+</body>
+</html>
